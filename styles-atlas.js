@@ -1,3 +1,4 @@
+import {naturalStudies} from './natural-studies.js';
 export const atlas = [
   {
     id: "liquid", title: "Liquid Glass", category: "Glass and light",
@@ -395,11 +396,12 @@ if(gl){
   }
 ];
 
+atlas.push(...naturalStudies);
 const baseStyles = `
 .sample{position:relative;display:grid;place-items:center;isolation:isolate;container-type:inline-size;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font:600 14px/1.2 system-ui,sans-serif;--x:50%;--y:50%;--dx:0px;--dy:0px;--rx:0deg;--ry:0deg;--a:132deg}
 .sample *{box-sizing:border-box}.sample>*{grid-area:1/1}.sample button{position:relative;border:1px solid currentColor;border-radius:8px;background:var(--bg);color:var(--fg);padding:6px 10px;font:inherit;cursor:pointer}.sample strong,.sample small{display:block}.sample strong{font-size:12cqw;line-height:.98;letter-spacing:-.055em}.sample small,.sample output,.sample b{font:600 clamp(8px,3.5cqw,14px)/1.3 ui-monospace,monospace}.sample button:focus-visible,.sample input:focus-visible{outline:3px solid #fa904c;outline-offset:2px}
 .sample:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 42%,var(--bg));opacity:.18;pointer-events:none;z-index:2}
-@keyframes fbTurn{to{transform:rotate(1turn)}}@keyframes fbDrift{to{transform:rotate(22deg) scale(1.2)}}@keyframes fbRoad{to{background-position:0 17px}}@keyframes fbProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes stripeRipple{from{transform:skewX(-9deg) translateX(-2px)}to{transform:skewX(9deg) translateX(2px)}}@keyframes thread{to{stroke-dashoffset:-16}}@keyframes plushBounce{from{transform:translateY(1%) scale(1.02,.98)}to{transform:translateY(-4%) scale(.98,1.02)}}@keyframes fbTurn{to{transform:rotate(1turn)}}@keyframes fbDrift{to{transform:rotate(22deg) scale(1.2)}}@keyframes fbRoad{to{background-position:0 17px}}@keyframes fbProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 `;
 function scoped(style){return '.sample.fx-'+style.id+'{'+style.css+'}'}
 const rest = '@media(prefers-reduced-motion:reduce){.sample *,.sample *:before,.sample *:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}}';

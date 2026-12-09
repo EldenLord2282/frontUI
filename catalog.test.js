@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {shots,layout,source} from './catalog.js';
-test('1325 distinct titled palette fixtures with portable source',()=>{
- assert.equal(shots.length,1325);assert.equal(new Set(shots.map(s=>s.id)).size,1325);
- assert.equal(new Set(shots.map(s=>s.title+s.color)).size,1325);
+test('2100 distinct titled palette fixtures with portable source',()=>{
+ assert.equal(shots.length,2100);assert.equal(new Set(shots.map(s=>s.id)).size,2100);
+ assert.equal(new Set(shots.map(s=>s.title+s.color)).size,2100);
  for(const s of shots){assert.ok(source(s).includes(s.body));assert.ok(source(s).includes('CC0-1.0'))}
 });
 test('masonry stays in bounds without overlaps at supported widths',()=>{
@@ -16,7 +16,7 @@ test('masonry stays in bounds without overlaps at supported widths',()=>{
 test('variants group by stable study identity and keep runnable standalone controls',async()=>{
  const {groupShots}=await import('./catalog.js');
  const groups=groupShots(shots);
- assert.equal(groups.length,53);
+ assert.equal(groups.length,84);
  for(const group of groups){
    const variants=shots.filter(s=>s.groupId===group.groupId);
    assert.equal(variants.length,25);

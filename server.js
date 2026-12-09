@@ -1,6 +1,6 @@
 import http from 'node:http';
 import { readFile } from 'node:fs/promises';
-const files = new Set(['index.html','styles.css','styles-atlas.js','interactions.js','app.js','catalog.js','benchmark.html']);
+const files = new Set(['index.html','styles.css','natural-studies.js','styles-atlas.js','interactions.js','app.js','catalog.js','benchmark.html']);
 const mime = {html:'text/html',css:'text/css',js:'text/javascript'};
 http.createServer(async (req,res) => {
   const path = new URL(req.url,'http://localhost').pathname.slice(1) || 'index.html';

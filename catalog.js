@@ -21,7 +21,7 @@ const originals=Array.from({length:300},(_,i)=>{
  return {studyIndex:i%studies.length,groupId:'study-'+(i%studies.length+1),id:'study-'+(i+1),title,category,body,color,bg,fg,ratio:[1.12,.94,1.25,1.04,.88,1.18][i%6]};
 });
 export const shots=[
- ...atlas.flatMap((style,index)=>palettes.map((_,variant)=>{
+ ...atlas.map((style,index)=>({style,index})).sort((a,b)=>Number(['Illustrated plates','Animal skins','Texture packs'].includes(b.style.category))-Number(['Illustrated plates','Animal skins','Texture packs'].includes(a.style.category))).flatMap(({style,index})=>palettes.map((_,variant)=>{
    const [color,bg,fg]=palettes[(index+variant)%palettes.length];
    const groupId='fx-'+style.id;
    return {id:variant?groupId+'-'+variant:groupId,groupId,title:style.title,category:style.category,style,body:style.markup,color,bg,fg,ratio:[1.1,.95,1.25][index%3]};
