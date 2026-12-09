@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {shots,layout,source} from './catalog.js';
-test('300 distinct titled palette fixtures with portable source',()=>{
- assert.equal(shots.length,300);assert.equal(new Set(shots.map(s=>s.id)).size,300);
- assert.equal(new Set(shots.map(s=>s.title+s.color)).size,300);
+test('1325 distinct titled palette fixtures with portable source',()=>{
+ assert.equal(shots.length,1325);assert.equal(new Set(shots.map(s=>s.id)).size,1325);
+ assert.equal(new Set(shots.map(s=>s.title+s.color)).size,1325);
  for(const s of shots){assert.ok(source(s).includes(s.body));assert.ok(source(s).includes('CC0-1.0'))}
 });
 test('masonry stays in bounds without overlaps at supported widths',()=>{
@@ -16,12 +16,13 @@ test('masonry stays in bounds without overlaps at supported widths',()=>{
 test('variants group by stable study identity and keep runnable standalone controls',async()=>{
  const {groupShots}=await import('./catalog.js');
  const groups=groupShots(shots);
- assert.equal(groups.length,12);
+ assert.equal(groups.length,53);
  for(const group of groups){
    const variants=shots.filter(s=>s.groupId===group.groupId);
    assert.equal(variants.length,25);
    for(const shot of variants){
      const html=source(shot);
+     if(shot.style?.id==='timeline'){assert.ok(html.includes('animation-timeline:--read'));assert.ok(!html.includes('<script>'));continue}
      const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
      assert.doesNotThrow(()=>new Function(script));
      assert.ok(html.includes('class="desk"'));
