@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frameboard scroll benchmark</title><style>body{font:15px system-ui;margin:16px}iframe{width:100%;height:70vh;border:1px solid #aaa}pre{white-space:pre-wrap}</style><h1>Feed scroll benchmark</h1><button id="run" disabled>Run benchmark</button><pre id="result" role="status"></pre><iframe src="./" title="Feed under test"></iframe><script type="module">
+const frame=document.querySelector('iframe'),run=document.querySelector('button'),result=document.querySelector('pre');
+function ready(){if(frame.contentDocument?.querySelector('#feed article'))run.disabled=false;else setTimeout(ready,100)}ready();
+run.onclick=async()=>{run.disabled=true;const w=frame.contentWindow;w.scrollTo(0,0);result.textContent='Measuring…';const tick=()=>new Promise(r=>requestAnimationFrame(r));let last=await tick(),elapsed=0,frames=0,slow=0,peak=0;
+while(elapsed<6000){const now=await tick(),dt=now-last;last=now;elapsed+=dt;frames++;if(dt>25)slow++;w.scrollTo(0,elapsed*2);peak=Math.max(peak,w.document.querySelectorAll('#feed article').length)}
+result.textContent=JSON.stringify({averageFPS:+(frames*1000/elapsed).toFixed(1),framesOver25ms:slow,percentOver25ms:+(100*slow/frames).toFixed(2),peakMountedCards:peak,scrollDistance:w.scrollY,userAgent:navigator.userAgent},null,2);run.disabled=false};
+</script></html>
