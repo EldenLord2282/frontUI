@@ -1,6 +1,6 @@
 # Frameboard
 
-A web-first UI discovery workbench. This is the Phase 1 performance prototype from the Frameboard product plan. Its 300 fixtures combine 12 original HTML/CSS studies with 25 palette variations. Variations are benchmark data, not independently curated submissions.
+A web-first UI discovery workbench. This is the Phase 1 performance prototype from the Frameboard product plan. The feed groups 300 variants into 12 interactive studies. Each detail offers 25 colorways with stable share links. Curated JavaScript powers the live controls and travels with the copied source. Variations are benchmark data, not independently curated submissions.
 
 ## Run
 
@@ -8,11 +8,11 @@ With Node 18 or newer, run `npm start` and open http://localhost:4173. Run `npm 
 
 ## Developer workflow
 
-Discover a shot, search by title, category, color or technology, open its preview, resize it, inspect and copy the standalone HTML, or save it to this browser. Keyboard shortcuts include Ctrl/Cmd+K for search, J/K for adjacent shots, S to save, C to copy, and Escape to close. The feed uses known heights, shortest-column packing, viewport windowing and native scrolling. Only the detail dialog mounts a sandboxed iframe. The sample code is CC0; each detail includes its attribution.
+Discover a shot, search by title, category, color or technology, open its preview, resize it, inspect and copy the standalone HTML, or save it to this browser. Keyboard shortcuts include Ctrl/Cmd+K for search, J/K for adjacent shots, S to save, C to copy, and Escape to close. The feed uses known heights, shortest-column packing, viewport windowing and native scrolling. Only the detail dialog mounts a opaque-origin sandboxed iframe with scripts enabled for bundled studies. The sample code is CC0; each detail includes its attribution.
 
 ## Performance gate
 
-Open `benchmark.html` on the same origin to measure a scripted native scroll through the live feed. Record device, browser, refresh rate and throttling with the output. Target a mid-range Android phone on 4G and a 2019-class laptop. Target 60 fps, below 1% janky frames, LCP below 2 s, INP below 100 ms and near-zero CLS. The harness measures scroll frame intervals and mounted cards only. Run real-device tests and 5–8 developer sessions before treating Phase 1 as accepted.
+Open `benchmark.html` on the same origin to measure a scripted native scroll through the 300-variant stress fixture using the same feed renderer. Record device, browser, refresh rate and throttling with the output. Target a mid-range Android phone on 4G and a 2019-class laptop. Target 60 fps, below 1% janky frames, LCP below 2 s, INP below 100 ms and near-zero CLS. The harness measures scroll frame intervals and mounted cards only. Run real-device tests and 5–8 developer sessions before treating Phase 1 as accepted.
 
 ## Production milestones
 

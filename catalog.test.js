@@ -13,3 +13,18 @@ test('masonry stays in bounds without overlaps at supported widths',()=>{
  assert.ok(bottom.size>=2&&bottom.size<=6)}
  assert.equal(layout([],375).height,0)
 });
+test('variants group by stable study identity and keep runnable standalone controls',async()=>{
+ const {groupShots}=await import('./catalog.js');
+ const groups=groupShots(shots);
+ assert.equal(groups.length,12);
+ for(const group of groups){
+   const variants=shots.filter(s=>s.groupId===group.groupId);
+   assert.equal(variants.length,25);
+   for(const shot of variants){
+     const html=source(shot);
+     const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+     assert.doesNotThrow(()=>new Function(script));
+     assert.ok(html.includes('class="desk"'));
+   }
+ }
+});
