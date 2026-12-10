@@ -1,0 +1,49 @@
+{
+  "id": "orbit-log",
+  "title": "Orbit log",
+  "description": "A floating split action swings observation types out of a tilted orbit.",
+  "category": "buttons",
+  "subcategory": "floating split",
+  "tier": 1,
+  "tags": [
+    "buttons",
+    "floating split",
+    "Spatial depth"
+  ],
+  "style_family": "Spatial depth",
+  "palette": [
+    "#252937",
+    "#f4ece0",
+    "#eed099"
+  ],
+  "fonts": [
+    {
+      "name": "system-ui",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "A floating split action swings observation types out of a tilted orbit.",
+  "surprise_detail": "Choosing a type changes the primary logging action.",
+  "motion_personality": "orbital",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

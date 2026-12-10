@@ -1,0 +1,49 @@
+{
+  "id": "afterimage",
+  "title": "Afterimage",
+  "description": "Two drifting dot rasters interleave into a single locked frequency.",
+  "category": "switches",
+  "subcategory": "switch",
+  "tier": 1,
+  "tags": [
+    "switches",
+    "switch",
+    "Dithered CRT"
+  ],
+  "style_family": "Dithered CRT",
+  "palette": [
+    "#171d28",
+    "#e6ecf0",
+    "#a2d6dd"
+  ],
+  "fonts": [
+    {
+      "name": "monospace",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "Two drifting dot rasters interleave into a single locked frequency.",
+  "surprise_detail": "A frequency readout changes as the traces align.",
+  "motion_personality": "stepped",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

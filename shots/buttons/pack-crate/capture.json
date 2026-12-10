@@ -1,0 +1,14 @@
+{
+  "poster": "shots/buttons/pack-crate/poster.png",
+  "clip": "shots/buttons/pack-crate/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#ffdc83",
+    "#31281e",
+    "#8c3821",
+    "#ffdc66",
+    "#c3691e"
+  ]
+}

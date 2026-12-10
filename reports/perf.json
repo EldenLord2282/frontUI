@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fold-letter",
+    "frames": 94,
+    "over25ms": 2,
+    "droppedEstimate": 6,
+    "maxMs": 76.4
+  },
+  {
+    "id": "lens-mark",
+    "frames": 94,
+    "over25ms": 1,
+    "droppedEstimate": 4,
+    "maxMs": 90.3
+  },
+  {
+    "id": "orbit-log",
+    "frames": 94,
+    "over25ms": 0,
+    "droppedEstimate": 0,
+    "maxMs": 7.4
+  },
+  {
+    "id": "pack-crate",
+    "frames": 94,
+    "over25ms": 0,
+    "droppedEstimate": 0,
+    "maxMs": 13.9
+  },
+  {
+    "id": "proof-press",
+    "frames": 94,
+    "over25ms": 1,
+    "droppedEstimate": 1,
+    "maxMs": 31.93
+  },
+  {
+    "id": "trace-route",
+    "frames": 94,
+    "over25ms": 0,
+    "droppedEstimate": 0,
+    "maxMs": 7.2
+  },
+  {
+    "id": "afterimage",
+    "frames": 94,
+    "over25ms": 2,
+    "droppedEstimate": 4,
+    "maxMs": 55.5
+  },
+  {
+    "id": "pilot-latch",
+    "frames": 94,
+    "over25ms": 2,
+    "droppedEstimate": 13,
+    "maxMs": 191.63
+  },
+  {
+    "id": "reed-gate",
+    "frames": 94,
+    "over25ms": 1,
+    "droppedEstimate": 1,
+    "maxMs": 27.9
+  },
+  {
+    "id": "seam-pass",
+    "frames": 94,
+    "over25ms": 0,
+    "droppedEstimate": 0,
+    "maxMs": 14
+  }
+]

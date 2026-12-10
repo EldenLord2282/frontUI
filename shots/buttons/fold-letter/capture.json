@@ -1,0 +1,14 @@
+{
+  "poster": "shots/buttons/fold-letter/poster.png",
+  "clip": "shots/buttons/fold-letter/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#e8efdc",
+    "#29392e",
+    "#536b48",
+    "#9dad92",
+    "#9ead92"
+  ]
+}

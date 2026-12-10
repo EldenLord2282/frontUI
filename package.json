@@ -4,6 +4,24 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test catalog.test.js"
+    "dev": "npm run build-manifest && vite --config harness/vite.config.ts",
+    "build": "npm run build-manifest && tsc -p harness && vite build --config harness/vite.config.ts",
+    "validate": "node scripts/validate.mjs",
+    "build-manifest": "node scripts/build-manifest.mjs",
+    "test": "node --test catalog.test.js && node scripts/browser.mjs test",
+    "capture": "node scripts/browser.mjs capture",
+    "perf": "node scripts/browser.mjs perf"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "ajv": "8.17.1",
+    "axe-core": "4.10.3",
+    "playwright": "1.55.1",
+    "pngjs": "7.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "5.7.3",
+    "vite": "6.4.1"
   }
 }

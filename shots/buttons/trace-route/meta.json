@@ -1,0 +1,49 @@
+{
+  "id": "trace-route",
+  "title": "Trace route",
+  "description": "A probe lights three junctions along one of two local routes.",
+  "category": "buttons",
+  "subcategory": "ghost",
+  "tier": 1,
+  "tags": [
+    "buttons",
+    "ghost",
+    "Terminal"
+  ],
+  "style_family": "Terminal",
+  "palette": [
+    "#132322",
+    "#d7f6ca",
+    "#9bdea9"
+  ],
+  "fonts": [
+    {
+      "name": "monospace",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "A probe lights three junctions along one of two local routes.",
+  "surprise_detail": "Successive probes alternate between east and west mirrors.",
+  "motion_personality": "snappy",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "poster": "shots/buttons/lens-mark/poster.png",
+  "clip": "shots/buttons/lens-mark/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#deeced",
+    "#23353e",
+    "#ddebec",
+    "#e2eeef",
+    "#e0edee"
+  ]
+}

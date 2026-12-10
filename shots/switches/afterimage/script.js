@@ -1,0 +1,12 @@
+const main=document.querySelector('main');
+const button=main.querySelector('button');
+const status=main.querySelector('[role=status]');
+function activate(){
+  const enabled=main.classList.toggle('active');
+  button.setAttribute('aria-checked',String(enabled));
+  status.textContent=enabled?'60 Hz · phase locked':'Off';
+}
+button.onclick=activate;
+// Record the same interaction a visitor activates.
+if(new URLSearchParams(location.search).get('demo')==='1')setInterval(()=>{if(!document.hidden)activate()},1500);
+

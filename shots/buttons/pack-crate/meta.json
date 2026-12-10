@@ -1,0 +1,49 @@
+{
+  "id": "pack-crate",
+  "title": "Pack crate",
+  "description": "Three packing blocks drop in sequence before dispatch seals the order.",
+  "category": "buttons",
+  "subcategory": "loading",
+  "tier": 1,
+  "tags": [
+    "buttons",
+    "loading",
+    "Neo-brutalism"
+  ],
+  "style_family": "Neo-brutalism",
+  "palette": [
+    "#ffdc83",
+    "#31281e",
+    "#8c3821"
+  ],
+  "fonts": [
+    {
+      "name": "system-ui",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "Three packing blocks drop in sequence before dispatch seals the order.",
+  "surprise_detail": "A serial number advances only after packing completes.",
+  "motion_personality": "heavy",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

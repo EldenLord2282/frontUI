@@ -1,0 +1,49 @@
+{
+  "id": "lens-mark",
+  "title": "Lens mark",
+  "description": "Two chromatic contours align when a survey coordinate is pinned.",
+  "category": "buttons",
+  "subcategory": "icon",
+  "tier": 1,
+  "tags": [
+    "buttons",
+    "icon",
+    "Prism glass"
+  ],
+  "style_family": "Prism glass",
+  "palette": [
+    "#deeced",
+    "#23353e",
+    "#2b5a70"
+  ],
+  "fonts": [
+    {
+      "name": "system-ui",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "Two chromatic contours align when a survey coordinate is pinned.",
+  "surprise_detail": "A highlight tracks pointer position across the optical lens.",
+  "motion_personality": "fluid",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

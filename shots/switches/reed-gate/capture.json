@@ -1,0 +1,14 @@
+{
+  "poster": "shots/switches/reed-gate/poster.png",
+  "clip": "shots/switches/reed-gate/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#e8d6ad",
+    "#272f28",
+    "#cfd6ad",
+    "#91bfad",
+    "#77745f"
+  ]
+}

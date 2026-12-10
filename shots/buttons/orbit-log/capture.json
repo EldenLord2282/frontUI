@@ -1,0 +1,14 @@
+{
+  "poster": "shots/buttons/orbit-log/poster.png",
+  "clip": "shots/buttons/orbit-log/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#252937",
+    "#f4ece0",
+    "#eed099",
+    "#a3cde0",
+    "#e7e0d5"
+  ]
+}

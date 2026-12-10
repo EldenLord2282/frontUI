@@ -1,0 +1,14 @@
+{
+  "poster": "shots/buttons/trace-route/poster.png",
+  "clip": "shots/buttons/trace-route/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#132322",
+    "#d7f6ca",
+    "#9bdea9",
+    "#13235d",
+    "#d7f6bf"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fold-letter",
+  "title": "Fold letter",
+  "description": "Two ruled corners fold inward and seal the saved field letter.",
+  "category": "buttons",
+  "subcategory": "secondary",
+  "tier": 1,
+  "tags": [
+    "buttons",
+    "secondary",
+    "Origami"
+  ],
+  "style_family": "Origami",
+  "palette": [
+    "#e8efdc",
+    "#29392e",
+    "#536b48"
+  ],
+  "fonts": [
+    {
+      "name": "Georgia",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "Two ruled corners fold inward and seal the saved field letter.",
+  "surprise_detail": "Reopen the letter to expose its ruled inside.",
+  "motion_personality": "precise",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

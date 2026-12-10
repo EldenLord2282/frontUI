@@ -1,0 +1,49 @@
+{
+  "id": "reed-gate",
+  "title": "Reed gate",
+  "description": "Carved banks of reeds part around a night-watch moon.",
+  "category": "switches",
+  "subcategory": "switch",
+  "tier": 1,
+  "tags": [
+    "switches",
+    "switch",
+    "Woodblock"
+  ],
+  "style_family": "Woodblock",
+  "palette": [
+    "#e8d6ad",
+    "#272f28",
+    "#40583d"
+  ],
+  "fonts": [
+    {
+      "name": "Georgia",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "Carved banks of reeds part around a night-watch moon.",
+  "surprise_detail": "A narrow reflection appears below the moon.",
+  "motion_personality": "organic",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

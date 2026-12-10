@@ -11,3 +11,5 @@
 @media(max-width:650px){#filters{width:100%}.swatch{flex-basis:36px;height:36px}}
 
 .shot>strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.shot:focus-visible>strong{text-decoration:underline}
+
+.review-link{align-self:center;color:var(--ink);padding:5px 8px;text-decoration:underline;text-underline-offset:4px;font-size:14px}@media(max-width:560px){header{flex-wrap:wrap;gap:6px}header nav{order:2;flex-basis:100%}}

@@ -1,0 +1,652 @@
+[
+  {
+    "id": "fold-letter",
+    "title": "Fold letter",
+    "description": "Two ruled corners fold inward and seal the saved field letter.",
+    "category": "buttons",
+    "subcategory": "secondary",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "secondary",
+      "Origami"
+    ],
+    "style_family": "Origami",
+    "palette": [
+      "#e8efdc",
+      "#29392e",
+      "#536b48"
+    ],
+    "fonts": [
+      {
+        "name": "Georgia",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Two ruled corners fold inward and seal the saved field letter.",
+    "surprise_detail": "Reopen the letter to expose its ruled inside.",
+    "motion_personality": "precise",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/fold-letter",
+    "bytes": 4139,
+    "capture": {
+      "poster": "shots/buttons/fold-letter/poster.png",
+      "clip": "shots/buttons/fold-letter/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#e8efdc",
+        "#29392e",
+        "#536b48",
+        "#9dad92",
+        "#9ead92"
+      ]
+    }
+  },
+  {
+    "id": "lens-mark",
+    "title": "Lens mark",
+    "description": "Two chromatic contours align when a survey coordinate is pinned.",
+    "category": "buttons",
+    "subcategory": "icon",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "icon",
+      "Prism glass"
+    ],
+    "style_family": "Prism glass",
+    "palette": [
+      "#deeced",
+      "#23353e",
+      "#2b5a70"
+    ],
+    "fonts": [
+      {
+        "name": "system-ui",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Two chromatic contours align when a survey coordinate is pinned.",
+    "surprise_detail": "A highlight tracks pointer position across the optical lens.",
+    "motion_personality": "fluid",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/lens-mark",
+    "bytes": 4313,
+    "capture": {
+      "poster": "shots/buttons/lens-mark/poster.png",
+      "clip": "shots/buttons/lens-mark/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#deeced",
+        "#23353e",
+        "#ddebec",
+        "#e2eeef",
+        "#e0edee"
+      ]
+    }
+  },
+  {
+    "id": "orbit-log",
+    "title": "Orbit log",
+    "description": "A floating split action swings observation types out of a tilted orbit.",
+    "category": "buttons",
+    "subcategory": "floating split",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "floating split",
+      "Spatial depth"
+    ],
+    "style_family": "Spatial depth",
+    "palette": [
+      "#252937",
+      "#f4ece0",
+      "#eed099"
+    ],
+    "fonts": [
+      {
+        "name": "system-ui",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "A floating split action swings observation types out of a tilted orbit.",
+    "surprise_detail": "Choosing a type changes the primary logging action.",
+    "motion_personality": "orbital",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/orbit-log",
+    "bytes": 4877,
+    "capture": {
+      "poster": "shots/buttons/orbit-log/poster.png",
+      "clip": "shots/buttons/orbit-log/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#252937",
+        "#f4ece0",
+        "#eed099",
+        "#a3cde0",
+        "#e7e0d5"
+      ]
+    }
+  },
+  {
+    "id": "pack-crate",
+    "title": "Pack crate",
+    "description": "Three packing blocks drop in sequence before dispatch seals the order.",
+    "category": "buttons",
+    "subcategory": "loading",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "loading",
+      "Neo-brutalism"
+    ],
+    "style_family": "Neo-brutalism",
+    "palette": [
+      "#ffdc83",
+      "#31281e",
+      "#8c3821"
+    ],
+    "fonts": [
+      {
+        "name": "system-ui",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Three packing blocks drop in sequence before dispatch seals the order.",
+    "surprise_detail": "A serial number advances only after packing completes.",
+    "motion_personality": "heavy",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/pack-crate",
+    "bytes": 4245,
+    "capture": {
+      "poster": "shots/buttons/pack-crate/poster.png",
+      "clip": "shots/buttons/pack-crate/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#ffdc83",
+        "#31281e",
+        "#8c3821",
+        "#ffdc66",
+        "#c3691e"
+      ]
+    }
+  },
+  {
+    "id": "proof-press",
+    "title": "Proof press",
+    "description": "Two offset ink plates register around a fresh proof.",
+    "category": "buttons",
+    "subcategory": "primary",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "primary",
+      "Risograph"
+    ],
+    "style_family": "Risograph",
+    "palette": [
+      "#f3ead4",
+      "#352c26",
+      "#98352e"
+    ],
+    "fonts": [
+      {
+        "name": "Georgia",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Two offset ink plates register around a fresh proof.",
+    "surprise_detail": "Each pull increments the print edition.",
+    "motion_personality": "mechanical",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/proof-press",
+    "bytes": 3975,
+    "capture": {
+      "poster": "shots/buttons/proof-press/poster.png",
+      "clip": "shots/buttons/proof-press/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#f3ead4",
+        "#352c26",
+        "#98352e",
+        "#db9348",
+        "#355085"
+      ]
+    }
+  },
+  {
+    "id": "trace-route",
+    "title": "Trace route",
+    "description": "A probe lights three junctions along one of two local routes.",
+    "category": "buttons",
+    "subcategory": "ghost",
+    "tier": 1,
+    "tags": [
+      "buttons",
+      "ghost",
+      "Terminal"
+    ],
+    "style_family": "Terminal",
+    "palette": [
+      "#132322",
+      "#d7f6ca",
+      "#9bdea9"
+    ],
+    "fonts": [
+      {
+        "name": "monospace",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "A probe lights three junctions along one of two local routes.",
+    "surprise_detail": "Successive probes alternate between east and west mirrors.",
+    "motion_personality": "snappy",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/buttons/trace-route",
+    "bytes": 3863,
+    "capture": {
+      "poster": "shots/buttons/trace-route/poster.png",
+      "clip": "shots/buttons/trace-route/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#132322",
+        "#d7f6ca",
+        "#9bdea9",
+        "#13235d",
+        "#d7f6bf"
+      ]
+    }
+  },
+  {
+    "id": "afterimage",
+    "title": "Afterimage",
+    "description": "Two drifting dot rasters interleave into a single locked frequency.",
+    "category": "switches",
+    "subcategory": "switch",
+    "tier": 1,
+    "tags": [
+      "switches",
+      "switch",
+      "Dithered CRT"
+    ],
+    "style_family": "Dithered CRT",
+    "palette": [
+      "#171d28",
+      "#e6ecf0",
+      "#a2d6dd"
+    ],
+    "fonts": [
+      {
+        "name": "monospace",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Two drifting dot rasters interleave into a single locked frequency.",
+    "surprise_detail": "A frequency readout changes as the traces align.",
+    "motion_personality": "stepped",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/switches/afterimage",
+    "bytes": 3979,
+    "capture": {
+      "poster": "shots/switches/afterimage/poster.png",
+      "clip": "shots/switches/afterimage/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#171d28",
+        "#e6ecf0",
+        "#751d28",
+        "#678790",
+        "#d9ecf0"
+      ]
+    }
+  },
+  {
+    "id": "pilot-latch",
+    "title": "Pilot latch",
+    "description": "A brass lever rides a cam detent and exposes the striped safety flag.",
+    "category": "switches",
+    "subcategory": "switch",
+    "tier": 1,
+    "tags": [
+      "switches",
+      "switch",
+      "Hardware"
+    ],
+    "style_family": "Hardware",
+    "palette": [
+      "#d2d1c5",
+      "#202522",
+      "#384d36"
+    ],
+    "fonts": [
+      {
+        "name": "monospace",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "A brass lever rides a cam detent and exposes the striped safety flag.",
+    "surprise_detail": "The inspection window changes from SAFE to LIVE.",
+    "motion_personality": "weighted",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/switches/pilot-latch",
+    "bytes": 4081,
+    "capture": {
+      "poster": "shots/switches/pilot-latch/poster.png",
+      "clip": "shots/switches/pilot-latch/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#d2d1c5",
+        "#202522",
+        "#484b40",
+        "#d8ce8f",
+        "#dedec2"
+      ]
+    }
+  },
+  {
+    "id": "reed-gate",
+    "title": "Reed gate",
+    "description": "Carved banks of reeds part around a night-watch moon.",
+    "category": "switches",
+    "subcategory": "switch",
+    "tier": 1,
+    "tags": [
+      "switches",
+      "switch",
+      "Woodblock"
+    ],
+    "style_family": "Woodblock",
+    "palette": [
+      "#e8d6ad",
+      "#272f28",
+      "#40583d"
+    ],
+    "fonts": [
+      {
+        "name": "Georgia",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "Carved banks of reeds part around a night-watch moon.",
+    "surprise_detail": "A narrow reflection appears below the moon.",
+    "motion_personality": "organic",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/switches/reed-gate",
+    "bytes": 4026,
+    "capture": {
+      "poster": "shots/switches/reed-gate/poster.png",
+      "clip": "shots/switches/reed-gate/demo.webm",
+      "width": 480,
+      "height": 360,
+      "duration_s": 4,
+      "palette": [
+        "#e8d6ad",
+        "#272f28",
+        "#cfd6ad",
+        "#91bfad",
+        "#77745f"
+      ]
+    }
+  },
+  {
+    "id": "seam-pass",
+    "title": "Seam pass",
+    "description": "A trail patch laces its broken seam shut when membership activates.",
+    "category": "switches",
+    "subcategory": "switch",
+    "tier": 1,
+    "tags": [
+      "switches",
+      "switch",
+      "Embroidery"
+    ],
+    "style_family": "Embroidery",
+    "palette": [
+      "#462f3c",
+      "#fff2d8",
+      "#f4c890"
+    ],
+    "fonts": [
+      {
+        "name": "Georgia",
+        "license": "System font; not redistributed"
+      }
+    ],
+    "signature_idea": "A trail patch laces its broken seam shut when membership activates.",
+    "surprise_detail": "The final stitch curls into a check mark.",
+    "motion_personality": "threaded",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+    "performance": {
+      "cost": "low",
+      "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+    },
+    "accessibility": {
+      "reduced_motion": "Immediate visual state and an underlined status readout.",
+      "keyboard": "Tab to focus, Space or Enter to activate."
+    },
+    "aspect_ratio": "4:3",
+    "preview": {
+      "mode": "hover-clip",
+      "duration_s": 4
+    },
+    "license": "MIT",
+    "path": "shots/switches/seam-pass",
+    "bytes": 4067,
+    "capture": {
+      "poster": "shots/switches/seam-pass/poster.png",
+      "clip": null,
+      "width": 480,
+      "height": 360,
+      "duration_s": null,
+      "palette": [
+        "#462f3c",
+        "#583b49",
+        "#fff2d8",
+        "#634552",
+        "#f4c890"
+      ]
+    }
+  }
+]

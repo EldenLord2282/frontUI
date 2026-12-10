@@ -1,0 +1,14 @@
+{
+  "poster": "shots/switches/afterimage/poster.png",
+  "clip": "shots/switches/afterimage/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#171d28",
+    "#e6ecf0",
+    "#751d28",
+    "#678790",
+    "#d9ecf0"
+  ]
+}

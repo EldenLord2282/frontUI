@@ -1,0 +1,49 @@
+{
+  "id": "pilot-latch",
+  "title": "Pilot latch",
+  "description": "A brass lever rides a cam detent and exposes the striped safety flag.",
+  "category": "switches",
+  "subcategory": "switch",
+  "tier": 1,
+  "tags": [
+    "switches",
+    "switch",
+    "Hardware"
+  ],
+  "style_family": "Hardware",
+  "palette": [
+    "#d2d1c5",
+    "#202522",
+    "#384d36"
+  ],
+  "fonts": [
+    {
+      "name": "monospace",
+      "license": "System font; not redistributed"
+    }
+  ],
+  "signature_idea": "A brass lever rides a cam detent and exposes the striped safety flag.",
+  "surprise_detail": "The inspection window changes from SAFE to LIVE.",
+  "motion_personality": "weighted",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "browser_support": "Native buttons and CSS transitions. Enhanced easing has a standard transition fallback.",
+  "performance": {
+    "cost": "low",
+    "notes": "Event-driven motion confined to one control, with no persistent animation loop."
+  },
+  "accessibility": {
+    "reduced_motion": "Immediate visual state and an underlined status readout.",
+    "keyboard": "Tab to focus, Space or Enter to activate."
+  },
+  "aspect_ratio": "4:3",
+  "preview": {
+    "mode": "hover-clip",
+    "duration_s": 4
+  },
+  "license": "MIT"
+}

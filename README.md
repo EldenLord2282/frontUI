@@ -23,3 +23,15 @@ The MVP adds accounts, synced collections, submissions, a separate preview origi
 ## Illustrated and material studies
 
 The two illustrated plates reinterpret the royal card and tiger references using original vector artwork. Sixteen animal studies explore movement, pattern and light. Thirteen texture packs let you toggle between a butterfly specimen and a journal layout. Copy a pack’s HTML and replace the contents of `.page-face` to apply the material to your own content.
+
+## Component seed library
+
+Open **Component lab** in the gallery to review Batch 1. Its ten MIT-licensed button and switch studies have a separate manifest from the original CC0 atlas. The checked-in review build also runs on a static host.
+
+From the repository root, use Node 22, run `npm ci`, then `npx playwright install chromium ffmpeg`. Run `npm run dev` for the Vite, React and TypeScript review app. Run `npm start` to open the gallery with the built review app. If testing with an installed Chrome binary, set CHROME_PATH to its executable.
+
+### Add a shot
+
+1. Add index.html, style.css, script.js and meta.json under shots/category/slug. Import a family token sheet from packs/ in style.css. Give each shot keyboard controls, an explicit reduced-motion state, and a demo loop enabled by ?demo=1.
+2. Run `npm run validate`, `npm test`, `npm run capture`, then `npm run perf`. The checks cover offline bundles, the 30 KiB limit, schema, originality fields, keyboard access, reduced motion and serious/critical axe findings. Capture produces a static PNG and a roughly four-second WebM per shot. Performance records frame intervals and Playwright traces during a scripted interaction and scroll.
+3. Run `npm run build` to regenerate manifest.json, portable standalone.html files and the review app. Ingest reads the manifest for metadata, screenshot and clip paths, dimensions, and sampled colors. Each standalone file embeds its pack, behavior and MIT notice. Recheck on representative hardware before accepting the production frame-rate budget.

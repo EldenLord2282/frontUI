@@ -1,0 +1,3 @@
+:root{--paper:#f3ead4;--ink:#352c26;--accent:#98352e;--font:Georgia;--radius:10px;--intensity:1;--speed:450ms}
+:root[data-theme="dark"]{--paper:#192126;--ink:#f7f2e7;--accent:#cdcf9a}
+

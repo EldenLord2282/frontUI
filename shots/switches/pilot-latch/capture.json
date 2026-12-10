@@ -1,0 +1,14 @@
+{
+  "poster": "shots/switches/pilot-latch/poster.png",
+  "clip": "shots/switches/pilot-latch/demo.webm",
+  "width": 480,
+  "height": 360,
+  "duration_s": 4,
+  "palette": [
+    "#d2d1c5",
+    "#202522",
+    "#484b40",
+    "#d8ce8f",
+    "#dedec2"
+  ]
+}
